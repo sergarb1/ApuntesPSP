@@ -47,6 +47,8 @@ class JuegoNuevo(BaseModel):
     consola_id: int = Field(..., ge=1)
 ```
 
+![Pydantic valida el cuerpo: si cumple las reglas devuelve un objeto; si no, un 422](/ApuntesPSP/diagrams/pydantic-validacion.svg)
+
 ---
 
 ## 📦 `BaseModel` y `Field`

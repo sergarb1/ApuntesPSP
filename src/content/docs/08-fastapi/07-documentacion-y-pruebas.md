@@ -21,6 +21,8 @@ Documentar y probar deja de ser un trabajo extra: sale casi solo.
 
 **OpenAPI** es un estándar que describe una API en JSON: rutas, métodos, parámetros, cuerpos, respuestas y códigos. FastAPI lo construye leyendo tus decoradores y modelos.
 
+![El código genera el esquema OpenAPI y de él salen /docs, /redoc y TestClient](/ApuntesPSP/diagrams/openapi-docs-test.svg)
+
 ```bash
 curl http://127.0.0.1:8000/openapi.json
 ```

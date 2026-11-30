@@ -106,6 +106,8 @@ def listar_juegos(orden: str = "anio", descendente: bool = False):
 
 Devolver 10.000 filas de golpe es una mala idea: pesa, tarda y el cliente no lo necesita. Se pagina:
 
+![Paginación con LIMIT y OFFSET sobre 36 juegos](/ApuntesPSP/diagrams/paginacion-limit-offset.svg)
+
 ```python
 @app.get("/juegos")
 def listar_juegos(pagina: int = 1, tamano: int = 10):

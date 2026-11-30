@@ -17,6 +17,10 @@ Todo eso se resuelve con pocas líneas y sin inventar nada.
 
 ---
 
+![Las tres puertas de una petición: CORS, API key y ruta](/ApuntesPSP/diagrams/fastapi-puertas.svg)
+
+---
+
 ## 🔑 API key con `Depends`
 
 En la UD 8 viste la API key desde el lado del cliente. Ahora la exiges tú. El mecanismo se llama **dependencia**: una función que FastAPI ejecuta antes de la ruta.

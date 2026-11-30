@@ -81,6 +81,8 @@ conexion.close()
 
 Las conexiones de SQLite **no se comparten entre hilos**. Como uvicorn atiende peticiones en paralelo, lo más seguro es abrir y cerrar una por petición:
 
+![Una conexión SQLite por petición: abrir, ejecutar, commit y cerrar](/ApuntesPSP/diagrams/sqlite-conexion-peticion.svg)
+
 ```python
 import sqlite3
 from contextlib import closing

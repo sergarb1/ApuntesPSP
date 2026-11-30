@@ -76,6 +76,14 @@ zonas de agrupación sin texto interior (título como texto libre en la esquina)
 | metodos-http | `public/diagrams/metodos-http.svg` | `public/diagrams/metodos-http.excalidraw` | UD 7 | `06-http-y-apis-rest/02-metodos-http.md` | Los cinco métodos HTTP actuando sobre el mismo recurso /usuarios/5 |
 | rate-limit-429 | `public/diagrams/rate-limit-429.svg` | `public/diagrams/rate-limit-429.excalidraw` | UD 8 | `07-apis-comerciales/05-rate-limiting.md` | Ciclo del rate limit: petición, 429 Too Many Requests y reintento |
 | spring-di-contenedor | `public/diagrams/spring-di-contenedor.svg` | `public/diagrams/spring-di-contenedor.excalidraw` | UD 11 | `10-spring-boot/03-inyeccion-de-dependencias.md` | Contenedor IoC de Spring inyectando beans del Repository al Controller |
+| fastapi-pila | `public/diagrams/fastapi-pila.svg` | `public/diagrams/fastapi-pila.excalidraw` | UD 9 | `08-fastapi/01-que-es-fastapi.md` | La pila de FastAPI: cliente, uvicorn, rutas, Pydantic y SQLite |
+| fastapi-rutas | `public/diagrams/fastapi-rutas.svg` | `public/diagrams/fastapi-rutas.excalidraw` | UD 9 | `08-fastapi/02-primera-aplicacion-y-rutas.md` | El mapa de rutas y el origen de cada parámetro (ruta, consulta, cuerpo) |
+| pydantic-validacion | `public/diagrams/pydantic-validacion.svg` | `public/diagrams/pydantic-validacion.excalidraw` | UD 9 | `08-fastapi/03-modelos-pydantic.md` | Pydantic validando el cuerpo: objeto validado o 422 con el detalle |
+| fastapi-crud-codigos | `public/diagrams/fastapi-crud-codigos.svg` | `public/diagrams/fastapi-crud-codigos.excalidraw` | UD 9 | `08-fastapi/04-metodos-http-y-codigos.md` | Los cinco verbos sobre /juegos con sus códigos de éxito y de error |
+| sqlite-conexion-peticion | `public/diagrams/sqlite-conexion-peticion.svg` | `public/diagrams/sqlite-conexion-peticion.excalidraw` | UD 9 | `08-fastapi/05-persistencia-sqlite.md` | Conexión por petición: abrir, ejecutar, commit y cerrar |
+| paginacion-limit-offset | `public/diagrams/paginacion-limit-offset.svg` | `public/diagrams/paginacion-limit-offset.excalidraw` | UD 9 | `08-fastapi/06-filtros-y-paginacion.md` | LIMIT y OFFSET repartiendo 36 juegos en páginas |
+| openapi-docs-test | `public/diagrams/openapi-docs-test.svg` | `public/diagrams/openapi-docs-test.excalidraw` | UD 9 | `08-fastapi/07-documentacion-y-pruebas.md` | El código genera OpenAPI y de ahí salen /docs, /redoc y TestClient |
+| fastapi-puertas | `public/diagrams/fastapi-puertas.svg` | `public/diagrams/fastapi-puertas.excalidraw` | UD 9 | `08-fastapi/08-seguridad-y-despliegue.md` | Las tres puertas de una petición: CORS, API key y ruta |
 
 ## Cómo editar un diagrama existente
 

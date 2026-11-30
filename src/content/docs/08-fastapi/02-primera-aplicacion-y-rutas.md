@@ -80,6 +80,8 @@ def estado():
 | `@app.patch` | PATCH | Modificar parte de un recurso |
 | `@app.delete` | DELETE | Borrar un recurso |
 
+![El mapa de rutas de FastAPI y el origen de cada parámetro](/ApuntesPSP/diagrams/fastapi-rutas.svg)
+
 La ruta siempre empieza por `/` y **no** lleva el dominio: `@app.get("/juegos")`, no `@app.get("http://localhost/juegos")`.
 
 ---

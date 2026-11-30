@@ -34,6 +34,8 @@ Ahora ese servidor lo escribes tú. Y no a mano con `socket`: usas un framework 
 | Validación de datos | **Pydantic** | Comprueba tipos, rangos y campos obligatorios |
 | Documentación | **FastAPI** | Genera Swagger y ReDoc a partir de tu propio código |
 
+![La pila de FastAPI: el cliente llama, uvicorn habla HTTP, FastAPI elige la ruta y Pydantic valida](/ApuntesPSP/diagrams/fastapi-pila.svg)
+
 ---
 
 ## 🧱 ¿Qué es un framework?

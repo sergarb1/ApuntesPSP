@@ -27,6 +27,8 @@ En la UD 7 mirabas los códigos desde fuera. Ahora los decides tú.
 | PATCH | `@app.patch` | Modificar algunos campos | **200** |
 | DELETE | `@app.delete` | Borrar un recurso | **204** |
 
+![Los cinco verbos sobre /juegos y sus códigos de estado](/ApuntesPSP/diagrams/fastapi-crud-codigos.svg)
+
 ```python
 from fastapi import FastAPI, HTTPException, status
 
