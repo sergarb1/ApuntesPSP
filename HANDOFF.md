@@ -28,7 +28,8 @@
 - **`f20dc02`** — UD 9 FastAPI (índice + capítulos + ejemplo + cierre + boletines) y Rick y Morty movido a la UD 7.
 - **`d9b0302`** — Regeneración de PDF, EPUB y DOCX con la UD 9.
 - **`ed1a0c6`** — Ocho diagramas Excalidraw nuevos en la UD 9.
-- **Tramo actual (sin commitear al escribir esto, verificar `git status`)** —
+- **`d92c5b8`** — Diagrama `flujo-errores-api` reparado + AGENTS/HANDOFF actualizados (sin cambios pendientes).
+- **Tramo anterior de esta sesión (ya en `master`, ver `git log`)** —
   - **UD 9 FastAPI** en `src/content/docs/08-fastapi/` + índice `08-fastapi.md`:
     - `01-que-es-fastapi`, `02-primera-aplicacion-y-rutas`, `03-modelos-pydantic`,
       `04-metodos-http-y-codigos`, `05-persistencia-sqlite`, `06-filtros-y-paginacion`,
