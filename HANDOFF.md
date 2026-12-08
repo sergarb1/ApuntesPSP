@@ -3,7 +3,8 @@
 > Documento de traspaso para cualquier LLM que continúe esta sesión.
 > **Actualízalo en cada paso grande** (cada commit de la cola) para que el relevo
 > siempre sepa qué está hecho, qué falta y con qué reglas se trabaja.
-> Última actualización: 2026-11-27 (UD 9 FastAPI completa, Rick y Morty movido a la UD 7; build 176 páginas).
+> Última actualización: 2026-12-08 (mayúsculas oracionales del sidebar/landing corregidas y
+> diagrama `flujo-errores-api` reparado; sin cambios pendientes de commit).
 
 ## 🎯 Encargo global (aprobado con «adelante a todo»)
 
@@ -24,7 +25,10 @@
 - **`8edb0cf`** — Título del punto 09 con «API gratuita sin registro».
 - **`5ee80e2`** — Boletín extra de Rick y Morty + `boletinesExtra`.
 - **`42ef0d7`** — Renumeración Opción A: carpetas, boletines, etiquetas `UD`/`Unidad`, `nav_order`, scripts y sidebar (el número sale del slug con `unitNum`).
-- **Tramo actual** —
+- **`f20dc02`** — UD 9 FastAPI (índice + capítulos + ejemplo + cierre + boletines) y Rick y Morty movido a la UD 7.
+- **`d9b0302`** — Regeneración de PDF, EPUB y DOCX con la UD 9.
+- **`ed1a0c6`** — Ocho diagramas Excalidraw nuevos en la UD 9.
+- **Tramo actual (sin commitear al escribir esto, verificar `git status`)** —
   - **UD 9 FastAPI** en `src/content/docs/08-fastapi/` + índice `08-fastapi.md`:
     - `01-que-es-fastapi`, `02-primera-aplicacion-y-rutas`, `03-modelos-pydantic`,
       `04-metodos-http-y-codigos`, `05-persistencia-sqlite`, `06-filtros-y-paginacion`,
@@ -40,7 +44,13 @@
     `unidadesExpandidas`, `boletinesReady`, `unitPuntos`), landing (tarjeta y boletines de la
     Unidad 9), `README.md`, `AGENTS.md`, `BOLETINES_CODIGOS`/`$boletinesCodes` y
     `UNIDADES`/`UD_NUM`/`NOMBRES_UNIDAD`.
-  - Verificación: `npm run build` → **176 páginas**; sidebar correcto (9 FastAPI, 10 Seguridad,
+    - **Mayúsculas oracionales**: `tituloPunto` + `sentenceCase` en `astro.config.mjs` y la landing
+    `src/content/docs/index.md` leen el `title` real del frontmatter (se respetan siglas: HTTP, NTP,
+    OpenAI, JSON, GIL); «APIs Comerciales» → «APIs comerciales» en 18 ficheros.
+  - **Diagrama `flujo-errores-api` (UD 8, punto 6)**: la caja `origen` (`requests.get(timeout=10)`)
+    pasó a panel vertical a la izquierda (60,110 · 320×460) con seis flechas horizontales `hl0`–`hl5`
+    hacia la columna de excepciones; nota movida a y=610. `scripts/check-diagramas.py` sin avisos.
+- Verificación: `npm run build` → **176 páginas**; sidebar correcto (9 FastAPI, 10 Seguridad,
     11 Alta disponibilidad, 12 Spring Boot); comprobador de enlaces internos con **0 rotos**.
 
 ## 📁 Artefactos fuera del repo
@@ -58,9 +68,9 @@
 ## ⚠️ Reglas de la sesión
 
 - **es-ES peninsular** obligatorio (vocabulario, mayúsculas oracionales, formato numérico español) — nota 1 antes de cerrar cualquier contenido.
-- **`python3`** (no existe `python`); **`rtk`** no está instalado → comandos planos.
+- **`python`** funciona (también `python3`); **`rtk`** no está instalado → comandos planos.
 - **NO regenerar DOCX/PDF/EPUB**: solo mantener actualizados los scripts.
-- Commits en **español**; excluir `?? .vscode/`; **sin pies de atribución de Codebuff/Freebuff**.
+- Commits en **español**; excluir `?? .vscode/`; **sin pies de atribución ni trailers de agentes**.
 - Verificación de contenido: `npm run build` (176 páginas) + comprobador de enlaces internos.
 
 ## 🔁 Cómo continuar

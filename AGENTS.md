@@ -109,6 +109,8 @@ Excepciones: `aprender`/`comprender`/`sorprender`; `manejar` como destreza; `cor
 
 Estilo oracional español: solo la primera palabra y los nombres propios. Nombres de sección ya normalizados: Laboratorio de tortura, Atrévete a pensar, Crucigrama de bits, ¿Quién soy?, Sé el código/proceso/hilo…, Poscréditos. Se conservan tal cual las siglas (TCP, VLAN, GIL), marcas y los nombres ingleses deliberados (`Fireside Chat`, `Pool Puzzle`, `Be the code`) y los segmentos de marca `CONRAD VS EL MUNDO` y `PRÓXIMAMENTE EN UXX`.
 
+Los títulos del sidebar y de la landing se derivan del `title` del frontmatter con `tituloPunto` + `sentenceCase` (o leyendo el `title` directamente): no escribirlos a mano en `astro.config.mjs` ni en `src/content/docs/index.md`, para no perder siglas ni nombres propios al renombrar capítulos.
+
 ### Terminología
 
 Se mantienen en inglés los términos técnicos asentados (socket, timeout, software, hardware, backup, router…) y todo lo que tenga función sintáctica: comandos, flags, parámetros, APIs, variables, nombres de fichero, IPs, versiones.
