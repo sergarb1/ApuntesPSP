@@ -3,8 +3,8 @@
 > Documento de traspaso para cualquier LLM que continúe esta sesión.
 > **Actualízalo en cada paso grande** (cada commit de la cola) para que el relevo
 > siempre sepa qué está hecho, qué falta y con qué reglas se trabaja.
-> Última actualización: 2026-12-08 (mayúsculas oracionales del sidebar/landing corregidas y
-> diagrama `flujo-errores-api` reparado; sin cambios pendientes de commit).
+> Última actualización: 2026-12-10 (revisión y reparación de los diagramas de Excalidraw de
+> las UD 7 en adelante; commit `7f53a96` en `master`, sin cambios pendientes de commit).
 
 ## 🎯 Encargo global (aprobado con «adelante a todo»)
 
@@ -29,6 +29,7 @@
 - **`d9b0302`** — Regeneración de PDF, EPUB y DOCX con la UD 9.
 - **`ed1a0c6`** — Ocho diagramas Excalidraw nuevos en la UD 9.
 - **`d92c5b8`** — Diagrama `flujo-errores-api` reparado + AGENTS/HANDOFF actualizados (sin cambios pendientes).
+- **`7f53a96`** — Reparación de 5 diagramas Excalidraw de las UD 7–12 (`aes-simetrico`, `firmas`, `event-loop`, `flujo-errores-api`, `dotenv-flujo`): etiquetas troceadas a dos/tres líneas, cajas ANA/BOB a 136 px y reescalado de cajas y flechas en `dotenv-flujo`. Verificado con el diagnóstico del navegador (27/27 diagramas de UD 7–12 sin avisos, `fuera.html` vacío) y `scripts/check-diagramas.py` en exit 0.
 - **Tramo anterior de esta sesión (ya en `master`, ver `git log`)** —
   - **UD 9 FastAPI** en `src/content/docs/08-fastapi/` + índice `08-fastapi.md`:
     - `01-que-es-fastapi`, `02-primera-aplicacion-y-rutas`, `03-modelos-pydantic`,
@@ -69,7 +70,7 @@
 ## ⚠️ Reglas de la sesión
 
 - **es-ES peninsular** obligatorio (vocabulario, mayúsculas oracionales, formato numérico español) — nota 1 antes de cerrar cualquier contenido.
-- **`python`** funciona (también `python3`); **`rtk`** no está instalado → comandos planos.
+- **`python`** funciona (también `python3`); **`rtk`** está instalado → prefijar comandos con `rtk` para ahorrar contexto.
 - **NO regenerar DOCX/PDF/EPUB**: solo mantener actualizados los scripts.
 - Commits en **español**; excluir `?? .vscode/`; **sin pies de atribución ni trailers de agentes**.
 - Verificación de contenido: `npm run build` (176 páginas) + comprobador de enlaces internos.
