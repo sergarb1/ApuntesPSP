@@ -4,7 +4,8 @@
 > **Actualízalo en cada paso grande** (cada commit de la cola) para que el relevo
 > siempre sepa qué está hecho, qué falta y con qué reglas se trabaja.
 > Última actualización: 2026-12-10 (revisión y reparación de los diagramas de Excalidraw de
-> las UD 7 en adelante; commit `7f53a96` en `master`, sin cambios pendientes de commit).
+> las UD 7 en adelante + regeneración de PDF, EPUB y DOCX; commits `7f53a96`, `68e5293` y
+> `b7e2d49` en `master`, sin cambios pendientes de commit).
 
 ## 🎯 Encargo global (aprobado con «adelante a todo»)
 
@@ -30,6 +31,7 @@
 - **`ed1a0c6`** — Ocho diagramas Excalidraw nuevos en la UD 9.
 - **`d92c5b8`** — Diagrama `flujo-errores-api` reparado + AGENTS/HANDOFF actualizados (sin cambios pendientes).
 - **`7f53a96`** — Reparación de 5 diagramas Excalidraw de las UD 7–12 (`aes-simetrico`, `firmas`, `event-loop`, `flujo-errores-api`, `dotenv-flujo`): etiquetas troceadas a dos/tres líneas, cajas ANA/BOB a 136 px y reescalado de cajas y flechas en `dotenv-flujo`. Verificado con el diagnóstico del navegador (27/27 diagramas de UD 7–12 sin avisos, `fuera.html` vacío) y `scripts/check-diagramas.py` en exit 0.
+- **`b7e2d49`** — Regeneración de los artefactos derivados a petición explícita: PDF (29,5 MB, ~921 páginas), EPUB (4,9 MB) y 25 DOCX (12 unidades + `INDICE.docx`) con los PNG de diagramas a 2×. Requirió `npm install` + aprobar `allowScripts` de `esbuild`, `puppeteer` y `sharp` (Chromium de puppeteer ya en caché).
 - **Tramo anterior de esta sesión (ya en `master`, ver `git log`)** —
   - **UD 9 FastAPI** en `src/content/docs/08-fastapi/` + índice `08-fastapi.md`:
     - `01-que-es-fastapi`, `02-primera-aplicacion-y-rutas`, `03-modelos-pydantic`,
@@ -71,7 +73,7 @@
 
 - **es-ES peninsular** obligatorio (vocabulario, mayúsculas oracionales, formato numérico español) — nota 1 antes de cerrar cualquier contenido.
 - **`python`** funciona (también `python3`); **`rtk`** está instalado → prefijar comandos con `rtk` para ahorrar contexto.
-- **NO regenerar DOCX/PDF/EPUB**: solo mantener actualizados los scripts.
+- **DOCX/PDF/EPUB**: se regeneran bajo petición explícita (2026-12-10: regenerados en `b7e2d49`). Comandos: `npm run pdf:local:es`, `npm run epub`, `node scripts/svg2png.mjs && python scripts/build_docx.py` (requieren `npm install`; aprobar `allowScripts` de `esbuild`/`puppeteer`/`sharp`).
 - Commits en **español**; excluir `?? .vscode/`; **sin pies de atribución ni trailers de agentes**.
 - Verificación de contenido: `npm run build` (176 páginas) + comprobador de enlaces internos.
 
